@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.egg-info/
+
+# local / OS / IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/tmp/
+
+# assessment brief (not part of the deliverable)
+Document/
