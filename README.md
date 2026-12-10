@@ -1,11 +1,17 @@
 # Expense Tracker API
 
+![Setup guide](docs/setup.gif)
+
+*The animation above shows the setup steps on Windows. Linux/macOS commands are in the Setup section below.*
+
 FastAPI, async SQLAlchemy 2.0, Pydantic v2, Alembic, PostgreSQL and Redis. Money is always `Decimal` in Python and
 `NUMERIC` in the database, never float.
 
 ## AI usage
 
-I used Claude (Anthropic's AI assistant) while building this project. I can explain any part of it in the review call.
+I used Claude (Anthropic's AI assistant) while building this project. It helped with the design and wrote most of the
+first drafts of the code and tests. I ran and committed the work step by step and I can explain any part of it in the
+review call.
 
 ## Setup
 
